@@ -1,0 +1,232 @@
+(footprint "Jack_speaPeter"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "speakON Combo, 2 pole combination of speakON socket and 6.35mm (1/4in) jack receptacle, horizontal pcb mount, replaces NLJ2MD-H, https://www.neutrik.com/en/product/nlj2mdxx-h")
+	(tags "neutrik speakon combo")
+	(property "Reference" "J7"
+		(at 14.5 -6.5 0)
+		(layer "F.SilkS")
+		(uuid "4f7347c0-7511-4979-8383-93a3abc1e797")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "AudioJack2"
+		(at 14.5 8.5 0)
+		(layer "F.Fab")
+		(uuid "65b4b5d0-25f6-498a-8e2d-1de52bef523d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87506bd3-233f-4676-8050-162f6e3ba4d8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Audio Jack, 2 Poles (Mono / TS)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bf4008bd-d330-457b-92b4-1d79a388fa70")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Jack*")
+	(sheetname "/")
+	(sheetfile "NewProject.kicad_sch")
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 5.32 -4.5)
+		(end 19.5 -4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a69607d0-1727-4e3a-856f-27977f8cebda")
+	)
+	(fp_line
+		(start 5.32 4.5)
+		(end 5.32 -4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "78a6696b-6ddb-43cf-a337-cdcd62aab3e3")
+	)
+	(fp_line
+		(start 5.32 4.5)
+		(end 5.5 4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "49ba235d-c963-4ba4-b6a4-dbbad330af48")
+	)
+	(fp_line
+		(start 5.32 4.5)
+		(end 19.5 4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c6e2a844-d4c9-41d8-826a-badcd2d422b7")
+	)
+	(fp_line
+		(start 15.4 4.5)
+		(end 15.4 -4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0496732d-65b8-47ad-bada-2dc093dbe9d6")
+	)
+	(fp_line
+		(start 19.5 4.5)
+		(end 19.5 -4.5)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "357ec721-a84c-4319-abf9-c015a9502a7e")
+	)
+	(fp_line
+		(start 2 6)
+		(end 2 -5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3314103c-a1e5-476f-886a-94f9c956d0d6")
+	)
+	(fp_line
+		(start 2 6)
+		(end 20.5 6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5ba6339b-e84a-4180-8247-8801ad2c7bfe")
+	)
+	(fp_line
+		(start 20.5 -5.5)
+		(end 2 -5.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "122bc363-9de0-4387-8130-a1214ffe8f52")
+	)
+	(fp_line
+		(start 20.5 -5.5)
+		(end 20.5 6)
+		(stroke
+			(width 0.032356)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2449768e-b2ea-46c8-95c3-f573b948be18")
+	)
+	(fp_line
+		(start 5.44 -4.38)
+		(end 19.5 -4.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "935a1694-f2b0-49b1-afb2-04d792fe79fa")
+	)
+	(fp_line
+		(start 5.44 4.38)
+		(end 19.5 4.38)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a3d82093-d34e-44a1-a135-7cb8f5b549f0")
+	)
+	(fp_line
+		(start 5.44 4.5)
+		(end 5.44 -4.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95644d4a-16cc-4f81-b0dc-61d9b49fc55a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 15 6 0)
+		(layer "F.Fab")
+		(uuid "c317a465-03d8-48a8-834a-db10507d4b02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" thru_hole rect
+		(at 4.1 0)
+		(size 2 4.5)
+		(drill oval 1 3.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "af49b3fa-b6c8-4e88-9d99-4eb80166221a")
+	)
+	(pad "" thru_hole rect
+		(at 13.7 0)
+		(size 2 4.5)
+		(drill oval 1 3.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "4aeaa7e9-cc47-4093-9621-9e8a0b5bb425")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_speakON-6.35mm_Neutrik_NLJ2MDXX-H_Horizontal.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
